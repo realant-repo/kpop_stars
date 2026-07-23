@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>K-pop Stars</title>
+    {% if inline_css %}
+    <style>
+    {{ inline_css|safe }}
+    </style>
+    {% else %}
+    <link rel="stylesheet" href="../static/styles.css">
+    {% endif %}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-group">
+          <span class="brand-badge">K</span>
+          <div>
+            <h1 class="brand">K-pop Stars</h1>
+            <p class="brand-tagline">Discover the latest artist highlights, photos, videos and news.</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <a class="nav-link" href="?lang=ko">KR</a>
+          <span class="divider">|</span>
+          <a class="nav-link" href="?lang=en">EN</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-panel">
+        {% set featured = artists[0] if artists|length else None %}
+        {% if featured %}
+        <div id="hero-card" class="hero-card" style="background-image:url('{{ featured.images[0] if featured.images else '../static/placeholder.svg' }}')">
+          <div class="hero-fade"></div>
+          <div class="hero-copy container">
+            <span class="hero-eyebrow">Featured Artist</span>
+            <h2 id="hero-name">{{ featured.name }}</h2>
+            <p id="hero-excerpt">{{ (featured.lang.ko.extract if featured.lang.get('ko') else featured.lang.en.extract)[:180] }}...</p>
+            <div class="hero-actions">
+              <a id="hero-view" class="btn primary" href="{{ link_prefix }}{{ featured._slug }}/index.html">View Profile</a>
+              <a id="hero-watch" class="btn secondary" href="{{ featured.links.youtube_search }}" target="_blank" rel="noopener">Watch Videos</a>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+      </section>
+
+      <section class="artist-grid container">
+        {% for a in artists %}
+        <article class="artist-card">
+          <a href="{{ link_prefix }}{{ a._slug }}/index.html">
+            <div class="artist-card-image" style="background-image:url('{{ a.images[0] if a.images else '../static/placeholder.svg' }}')"></div>
+            <div class="artist-card-body">
+              <h3>{{ a.name }}</h3>
+              <p>{{ (a.lang.ko.extract if a.lang.get('ko') else a.lang.en.extract)[:110] }}...</p>
+              <div class="artist-card-meta">
+                <span>{{ a.photos|length }} photos</span>
+                <span>{{ a.videos|length }} videos</span>
+              </div>
+            </div>
+          </a>
+        </article>
+        {% endfor %}
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© K-pop Stars — Browse artist highlights with embedded media.</div>
+    </footer>
+
+    <script>
+      const featuredArtists = [
+        {% for a in artists %}
+        {
+          name: {{ a.name|tojson }},
+          excerpt: {{ ((a.lang.ko.extract if a.lang.get('ko') else a.lang.en.extract)[:180] + '...')|tojson }},
+          image: {{ (a.images[0] if a.images else '../static/placeholder.svg')|tojson }},
+          profile: {{ (link_prefix + a._slug + '/index.html')|tojson }},
+          youtube: {{ a.links.youtube_search|tojson }}
+        }{% if not loop.last %},{% endif %}
+        {% endfor %}
+      ];
+
+      let heroIndex = 0;
+      const heroCard = document.getElementById('hero-card');
+      const heroName = document.getElementById('hero-name');
+      const heroExcerpt = document.getElementById('hero-excerpt');
+      const heroView = document.getElementById('hero-view');
+      const heroWatch = document.getElementById('hero-watch');
+
+      function updateHero() {
+        heroIndex = (heroIndex + 1) % featuredArtists.length;
+        const artist = featuredArtists[heroIndex];
+        if (!artist) return;
+        heroCard.style.backgroundImage = `url('${artist.image}')`;
+        heroName.textContent = artist.name;
+        heroExcerpt.textContent = artist.excerpt;
+        heroView.href = artist.profile;
+        heroWatch.href = artist.youtube;
+      }
+
+      if (featuredArtists.length > 1) {
+        setInterval(updateHero, 3000);
+      }
+    </script>
+  </body>
+  </html>

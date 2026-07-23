@@ -1,0 +1,109 @@
+{
+  "name": "블랙핑크",
+  "sources": {
+    "ko": "https://ko.wikipedia.org/wiki/BLACKPINK",
+    "en": "https://en.wikipedia.org/wiki/Blackpink"
+  },
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Blackpink_Coachella_2023_02_%28cropped%29.jpg/330px-Blackpink_Coachella_2023_02_%28cropped%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/20240809_Blackpink_Pink_Carpet_09.png/330px-20240809_Blackpink_Pink_Carpet_09.png"
+  ],
+  "lang": {
+    "ko": {
+      "title": "BLACKPINK",
+      "description": "대한민국의 4인조 다국적 걸 그룹",
+      "extract": "BLACKPINK(블랙핑크)는 2016년 8월 8일에 데뷔한 대한민국의 YG 엔터테인먼트 소속 4인조 다국적 걸 그룹이다. YG 엔터테인먼트 소속 아티스트들 중 처음으로 리더가 없는 그룹으로, 구성원 네 명이 친구처럼 지낸다. 팬 클럽 이름은 Blink(블링크)다.",
+      "content_urls": {
+        "desktop": {
+          "page": "https://ko.wikipedia.org/wiki/BLACKPINK",
+          "revisions": "https://ko.wikipedia.org/wiki/BLACKPINK?action=history",
+          "edit": "https://ko.wikipedia.org/wiki/BLACKPINK?action=edit",
+          "talk": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A1%A0:BLACKPINK"
+        },
+        "mobile": {
+          "page": "https://ko.wikipedia.org/wiki/BLACKPINK",
+          "revisions": "https://ko.wikipedia.org/wiki/Special:History/BLACKPINK",
+          "edit": "https://ko.wikipedia.org/wiki/BLACKPINK?action=edit",
+          "talk": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A1%A0:BLACKPINK"
+        }
+      }
+    },
+    "en": {
+      "title": "Blackpink",
+      "description": "South Korean girl group",
+      "extract": "Blackpink is a South Korean girl group formed by YG Entertainment. The group is composed of four members: Jisoo, Jennie, Rosé, and Lisa. Regarded by various publications as the \"biggest girl group in the world\", they are recognized as a leading force in the Korean Wave and an ambassador of the \"girl crush\" concept in K-pop, which explores themes of self-confidence and female empowerment.",
+      "content_urls": {
+        "desktop": {
+          "page": "https://en.wikipedia.org/wiki/Blackpink",
+          "revisions": "https://en.wikipedia.org/wiki/Blackpink?action=history",
+          "edit": "https://en.wikipedia.org/wiki/Blackpink?action=edit",
+          "talk": "https://en.wikipedia.org/wiki/Talk:Blackpink"
+        },
+        "mobile": {
+          "page": "https://en.wikipedia.org/wiki/Blackpink",
+          "revisions": "https://en.wikipedia.org/wiki/Special:History/Blackpink",
+          "edit": "https://en.wikipedia.org/wiki/Blackpink?action=edit",
+          "talk": "https://en.wikipedia.org/wiki/Talk:Blackpink"
+        }
+      }
+    }
+  },
+  "review": "블랙핑크 remains a compelling presence in the K-pop landscape. BLACKPINK(블랙핑크)는 2016년 8월 8일에 데뷔한 대한민국의 YG 엔터테인먼트 소속 4인조 다국적 걸 그룹이다. YG 엔터테인먼트 소속 아티스트들 중 처음으로 리더가 없는 그룹으로, 구성원 네 명이 친구처럼 지낸다. 팬 클럽 이름은 Blink(블링크)다. Their music, style, and public image make them a strong choice for both new listeners and dedicated fans.",
+  "links": {
+    "google_news": "https://www.google.com/search?q=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC&tbm=nws",
+    "naver_news": "https://search.naver.com/search.naver?where=news&query=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "youtube_search": "https://www.youtube.com/results?search_query=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "twitter_search": "https://twitter.com/search?q=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "instagram_search": "https://www.instagram.com/explore/tags/%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC/",
+    "spotify_search": "https://open.spotify.com/search/%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC"
+  },
+  "photos": [],
+  "videos": [],
+  "songs": [],
+  "media_links": {
+    "official_instagram": "https://www.instagram.com/explore/tags/%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC/",
+    "google_images": "https://www.google.com/search?tbm=isch&q=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "youtube_search": "https://www.youtube.com/results?search_query=%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "spotify_search": "https://open.spotify.com/search/%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC",
+    "wikipedia": "https://en.wikipedia.org/wiki/%EB%B8%94%EB%9E%99%ED%95%91%ED%81%AC"
+  },
+  "news": [
+    {
+      "title": "Next BLACKPINK? YG Global Audition Tour Opens - The Korea Daily",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44OHAwbWRVTGR0LU5FUFNlYzdRdEtNaWY4MEw1XzFKQUFnNk9WQlR3UFZmazVoT1ZZaU9CcURFR3JNcUFZOW1IYUVGdGtzMGl2M0lEWXNLUk5zTERGSVg2NlBZM3NJclN6Q3ctNTM1OG5hdw?oc=5",
+      "published": "Wed, 22 Jul 2026 16:34:34 GMT",
+      "source": "news.google.com"
+    },
+    {
+      "title": "BLACKPINK - 'Kill This Love' M/V HITS 1. - Weverse",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4a3lPb1pfNERURjJ4eGE2N0dmNnE1RUdTRXNOTjd2aUxIeVdVaUpkTzBod3U3bEoxbExHdzRoMzlsLVZRcGdHNFFUM0swMWxw?oc=5",
+      "published": "Sun, 12 Jul 2026 01:27:31 GMT",
+      "source": "news.google.com"
+    },
+    {
+      "title": "Documentary About BLACKPINK’s LISA To Premiere At TIFF In September – iHeart Radio - iHeartRadio Canada",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX09pSDhRTlZ0RG00dUo1WnFTTUEzOVVhYlA2LTVOZUJKbFlCYlpZanNNaEpHTlZPV0MyRzZBSzAtVS05Y25jbThrUGdaNV9DTEh2c2NsdDVEUzFyNXFSNlJwellpTW85WHZlU2pPdjZPZXl4RTVYaHRwc0wxUEkzaFFJMmFUS3hYQ1FVeU5wUnJKQ3p2N0ZYaVdOVlRxTzllVkFjOU94YkhSMURZ?oc=5",
+      "published": "Wed, 22 Jul 2026 14:49:06 GMT",
+      "source": "news.google.com"
+    },
+    {
+      "title": "BEAUTIFUL LISA AT URASSAY AND NADECH'S WEDDING! BLACKPINK's LISA was one of the guests at Urassaya Sperbund and Nadech Kugimiya's third wedding. (📸: LISA/Instagram Stories) - facebook.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUkJ2UkRtY2pJcUphSjU2YWpHWFdFbFQ4QnBqNWM4Y3ZyZk9pU3lHemgtRmdEQnRQWnd5ZTRrem1hSG54dExFdFBhQjEzUG5qMVFxbkU5RWdMUzhEQlhRa0dhRzRpZWxIWDdqWkZ2YVlKRXA1TFdfWF9LMzNJcmxJSWJQeUVnNjFSOFZhWjhndEFJcDRwWVlxTmRjd0FBcFI3Z19IclBoZzhrdGtYTjdlSTh2TjhNSnViSF9pNldnNzJCVWFvOFJhSzFhN3p0RmNFRFZxbjZkZw?oc=5",
+      "published": "Mon, 20 Jul 2026 23:10:01 GMT",
+      "source": "news.google.com"
+    },
+    {
+      "title": "Documentary about BLACKPINK’s LISA, ‘Always Lalisa,’ to World Premiere at 2026 Toronto International Film Festival - Billboard",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeG5pQWJXRXhrU0E4Z1FwMF9MY0RhejdHLTMycDRUOTI2TnphREt4TW9QVkllRkZ0YUlMbVh0Tk1iWEd1bFlUREhlMmhPSUM2bnpmY0JxY1c2WFpQX2JKNGRPb0V2b3Z3cG5ZWk9EZGowTFU2UWFmVzZQbjRTcU1fXzRUWkl6NjdVSUVZUU5UYUlQQm1YSWhxZ2UwWV9lTWRRdzBkLThrTmFQTjRV?oc=5",
+      "published": "Mon, 20 Jul 2026 16:13:46 GMT",
+      "source": "news.google.com"
+    },
+    {
+      "title": "Will Twice follow Blackpink's group-and-solo model? - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03cmFOM2lRWVgwVU5BYkk2dE1TWmVCOThYUGtqUkt6dFVsTC1jWTRCZ0piV0RzWVI1bXBrTVk0N3FDTVRRZVRxOEJxUjJDYmM3RHlQbjJQMA?oc=5",
+      "published": "Mon, 20 Jul 2026 06:14:54 GMT",
+      "source": "news.google.com"
+    }
+  ],
+  "news_summaries": []
+}

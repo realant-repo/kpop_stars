@@ -1,0 +1,5 @@
+{
+  "ad_top": "<!-- Test ad placeholder. Replace with your AdSense <ins> snippet. Example: <ins class=\"adsbygoogle\" style=\"display:block\" data-ad-client=\"ca-pub-xxxxxxxxxxxxxxxx\" data-ad-slot=\"1234567890\" data-ad-format=\"auto\"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script> -->",
+  "ad_header": "<!-- Header ad placeholder: replace with your ad code -->",
+  "ad_media": "<!-- Media ad placeholder: replace with your ad code -->"
+}

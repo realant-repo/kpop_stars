@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ artist.name }}</title>
+    <link rel="stylesheet" href="../static/styles.css">
+  </head>
+  <body>
+    <header class="artist-header">
+      <div class="container artist-nav">
+        <a class="back" href="../main_html/kpop_stars.html">← Back</a>
+        <div>
+          <h1 class="artist-title">{{ artist.name }}</h1>
+          <div class="lang-toggle"><a href="?lang=en">EN</a> · <a href="?lang=ko">KR</a></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container artist-page">
+      <section class="artist-top">
+        <div class="artist-hero">
+          <img src="{{ artist.images[0] if artist.images else '../static/placeholder.svg' }}" alt="{{ artist.name }}">
+          <div class="artist-hero-copy">
+            <span class="eyebrow">Artist</span>
+            <h2>{{ artist.name }}</h2>
+            <p>{{ (artist.lang.ko.extract if artist.lang.get('ko') else artist.lang.en.extract)[:260] }}</p>
+            <div class="artist-actions">
+              <a class="btn primary" href="{{ artist.links.youtube_search }}" target="_blank" rel="noopener">YouTube</a>
+              <a class="btn secondary" href="{{ artist.links.spotify_search }}" target="_blank" rel="noopener">Spotify</a>
+            </div>
+          </div>
+        </div>
+        <div class="artist-meta-cards">
+          <div class="meta-card">
+            <strong>Safe</strong>
+            <span>Media Links</span>
+          </div>
+          <div class="meta-card">
+            <strong>{{ artist.news|length }}</strong>
+            <span>News</span>
+          </div>
+          <div class="meta-card">
+            <strong>{{ artist.sources|length }}</strong>
+            <span>Sources</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="tabs-panel">
+        <div class="tabs">
+          <button class="tab-button active" data-tab="info">Info</button>
+          <button class="tab-button" data-tab="photos">Photos</button>
+          <button class="tab-button" data-tab="videos">Videos</button>
+          <button class="tab-button" data-tab="songs">Songs</button>
+          <button class="tab-button" data-tab="news">News</button>
+        </div>
+
+        <div class="tab-content active" id="tab-info">
+          <div class="content-grid">
+            <article class="content-card">
+              <h3>About</h3>
+              <p>{{ artist.lang.ko.extract if artist.lang.get('ko') else artist.lang.en.extract }}</p>
+              <div class="source-list">
+                {% for k,v in artist.sources.items() %}
+                  <a href="{{ v }}" target="_blank" rel="noopener">{{ k }}</a>
+                {% endfor %}
+              </div>
+            </article>
+
+            <article class="content-card">
+              <h3>Review</h3>
+              <p>{{ artist.review }}</p>
+            </article>
+
+            <article class="content-card">
+              <h3>Quick Links</h3>
+              <ul class="link-list">
+                <li><a href="{{ artist.links.youtube_search }}" target="_blank" rel="noopener">YouTube Search</a></li>
+                <li><a href="{{ artist.links.google_news }}" target="_blank" rel="noopener">News</a></li>
+                <li><a href="{{ artist.links.spotify_search }}" target="_blank" rel="noopener">Spotify</a></li>
+                <li><a href="{{ artist.links.instagram_search }}" target="_blank" rel="noopener">Instagram</a></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-photos">
+          <div class="content-card">
+            <h3>Images and Photo Sources</h3>
+            <p>To avoid copyright issues, this page provides safe media source links instead of hosting images directly.</p>
+            <ul class="link-list">
+              <li><a href="{{ artist.media_links.google_images }}" target="_blank" rel="noopener">Search Google Images for {{ artist.name }}</a></li>
+              <li><a href="{{ artist.media_links.official_instagram }}" target="_blank" rel="noopener">Official Instagram hashtag</a></li>
+              <li><a href="{{ artist.media_links.wikipedia }}" target="_blank" rel="noopener">Wikipedia entry</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-videos">
+          <div class="content-card">
+            <h3>Video Links</h3>
+            <p>For legal safety, this page links to official and search-based video sources rather than embedding unauthorized content.</p>
+            <ul class="link-list">
+              <li><a href="{{ artist.media_links.youtube_search }}" target="_blank" rel="noopener">YouTube search for {{ artist.name }}</a></li>
+              <li><a href="{{ artist.links.youtube_search }}" target="_blank" rel="noopener">Latest YouTube videos</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-songs">
+          <div class="content-card">
+            <h3>Music Platforms</h3>
+            <p>These are links to streaming and music search services for the artist.</p>
+            <ul class="link-list">
+              <li><a href="{{ artist.media_links.spotify_search }}" target="_blank" rel="noopener">Spotify search</a></li>
+              <li><a href="{{ artist.links.youtube_search }}" target="_blank" rel="noopener">YouTube Music search</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-news">
+          <div class="news-panel">
+            {% for n in artist.news %}
+            <article class="news-card">
+              <a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.title }}</a>
+              <p class="meta">{{ n.source }} {% if n.published %}· {{ n.published }}{% endif %}</p>
+            </article>
+            {% else %}
+            <p class="empty-state">No recent news at the moment.</p>
+            {% endfor %}
+          </div>
+          <div class="content-card notice-card">
+            <h3>Copyright-safe policy</h3>
+            <p>This site provides curated links, official media search paths, and original review text. No copyrighted images or videos are hosted here; all media is accessed through trusted external sources.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Auto-generated artist page</div>
+    </footer>
+
+    <script>
+      const tabs = document.querySelectorAll('.tab-button');
+      const contents = document.querySelectorAll('.tab-content');
+      tabs.forEach(button => {
+        button.addEventListener('click', () => {
+          tabs.forEach(btn => btn.classList.remove('active'));
+          contents.forEach(content => content.classList.remove('active'));
+          button.classList.add('active');
+          document.getElementById('tab-' + button.dataset.tab).classList.add('active');
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+[Unit]
+Description=K-pop site watcher (inotify)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/kwlsrua/ad_revenue/k-pop_star
+ExecStart=/usr/bin/python3 /home/kwlsrua/ad_revenue/k-pop_star/watch_and_build_inotify.py
+Restart=on-failure
+User=%i
+
+[Install]
+WantedBy=multi-user.target

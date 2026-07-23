@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ artist.name }} - {{ media_type }}</title>
+    <link rel="stylesheet" href="../static/styles.css">
+  </head>
+  <body>
+    <header>
+      <a href="{{ artist._slug }}.html">← Back</a>
+      <h1>{{ artist.name }} — {{ media_type }}</h1>
+    </header>
+    <main>
+      <p>This page contains links to external media searches for the artist. All external content is owned by third parties.</p>
+      <aside class="ad-slot">{% if ad_media %}{{ ad_media|safe }}{% else %}<div class="ad">[AD - MEDIA]</div>{% endif %}</aside>
+      <ul>
+        {% if media_type == 'Photos' %}
+          <li><a href="https://www.google.com/search?tbm=isch&q={{ artist.name|urlencode }}" target="_blank">Google Images</a></li>
+          <li><a href="https://commons.wikimedia.org/w/index.php?search={{ artist.name|urlencode }}" target="_blank">Wikimedia Commons</a></li>
+        {% elif media_type == 'Videos' %}
+          <li><a href="https://www.youtube.com/results?search_query={{ artist.name|urlencode }}" target="_blank">YouTube search</a></li>
+        {% else %}
+          <li><a href="https://open.spotify.com/search/{{ artist.name|urlencode }}" target="_blank">Spotify search</a></li>
+          <li><a href="https://music.youtube.com/search?q={{ artist.name|urlencode }}" target="_blank">YouTube Music search</a></li>
+        {% endif %}
+      </ul>
+    </main>
+    <footer>
+      <p>External links open in a new tab.</p>
+    </footer>
+  </body>
+  </html>
